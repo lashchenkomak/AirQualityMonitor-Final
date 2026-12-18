@@ -1,0 +1,25 @@
+# Core: web, DB, migrations (Roles 1, 7)
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+SQLAlchemy>=2.0,<2.1
+alembic>=1.13,<2
+psycopg[binary]>=3.2,<4
+python-dotenv>=1.0,<2
+
+# Open-Meteo client (Role 2); also used by FastAPI TestClient
+httpx[socks]>=0.28.1,<0.29
+
+# Scheduler: hourly ingestion, daily rollup, retention (Role 4)
+APScheduler>=3.10,<4
+
+# Notifications and CSV/PDF exports (Role 6)
+Mako>=1.3.0
+xhtml2pdf>=0.2.15
+
+# Web UI templates and forms (Role 7)
+jinja2>=3.1,<4
+python-multipart>=0.0.9
+tzdata>=2024.1
+
+# Tests
+pytest>=8,<10
